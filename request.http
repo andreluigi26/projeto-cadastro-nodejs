@@ -1,0 +1,29 @@
+### 1. Testar rota inicial
+GET http://localhost:3000/
+
+###
+
+### 2. Obter lista de pessoas (vazia no início)
+GET http://localhost:3000/pessoas
+
+###
+
+### 3. Criar uma nova pessoa
+POST http://localhost:3000/pessoas
+Content-Type: application/json
+
+{
+  "nome": "João Silva",
+  "idade": 30
+}
+
+###
+
+### 4. Copie o ID da resposta acima e cole abaixo (entre /pessoas/ e o fim da URL)
+### Exemplo: DELETE http://localhost:3000/pessoas/1711370123456
+DELETE http://localhost:3000/pessoas/1774474816828
+
+###
+
+### 5. Verificar que a pessoa foi deletada
+GET http://localhost:3000/pessoas
